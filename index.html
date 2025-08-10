@@ -1,0 +1,146 @@
+<!-- Keep your <!DOCTYPE html> and <html> as-is -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Services</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- AOS for animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .hover-underline::after {
+      content: '';
+      display: block;
+      width: 0;
+      height: 2px;
+      background: #2563eb;
+      transition: width .3s;
+    }
+
+    .hover-underline:hover::after {
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-gray-50 to-blue-50 text-gray-800">
+
+  <!-- Sticky Navbar -->
+  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur shadow-sm">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <h2 class="text-2xl font-bold text-blue-600 tracking-wide">Digital Innovations</h2>
+      <ul class="flex gap-6 font-medium">
+        <li><a href="#services" class="hover:text-blue-600 hover-underline transition">Services</a></li>
+        <li><a href="#contact" class="hover:text-blue-600 hover-underline transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+<header class="relative bg-gradient-to-r from-blue-500 to-indigo-600 py-32 text-center text-white overflow-hidden">
+  <!-- Background Image Layer -->
+  <div class="absolute inset-0">
+    <img src="assets/Service-page.jpg" alt="Service-page background"
+         class="w-full h-full object-cover opacity-30" />
+    <div class="absolute inset-0 bg-blue-900 opacity-40 mix-blend-multiply"></div>
+  </div>
+
+  <!-- Foreground Content -->
+  <div class="relative z-10 container mx-auto px-6">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-4 drop-shadow-lg">Our Creative Services</h1>
+    <p class="text-xl md:text-2xl mb-8 opacity-90">We design and build digital experiences that elevate your brand.</p>
+    <a href="#contact" class="inline-block bg-white text-blue-600 font-semibold px-8 py-3 rounded-full shadow-md hover:bg-gray-100 transition-all duration-300">
+      Get in Touch
+    </a>
+  </div>
+</header>
+
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 container mx-auto px-6" data-aos="fade-up">
+    <h3 class="text-4xl font-extrabold text-center mb-16 text-blue-900 tracking-tight">What We Offer</h3>
+    <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Service Card Template -->
+      <div class="bg-white/60 backdrop-blur-xl rounded-3xl shadow-xl p-8 text-center hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 border border-blue-100" data-aos="zoom-in">
+        <img src="assets/web-development.jpg" alt="Web Development" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover ring-4 ring-blue-200 shadow-lg">
+        <h4 class="text-xl font-bold mb-3 text-blue-900 flex items-center justify-center gap-2">
+          <i class="fas fa-code text-blue-900"></i> Web Development
+        </h4>
+        <p class="text-gray-600 leading-relaxed">Custom-coded websites optimized for performance and scalability.</p>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-xl rounded-3xl shadow-xl p-8 text-center hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 border border-blue-100" data-aos="zoom-in" data-aos-delay="100">
+        <img src="assets/UI-UX Design.webp" alt="UI/UX Design" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover ring-4 ring-blue-200 shadow-lg">
+        <h4 class="text-xl font-bold mb-3 text-blue-900 flex items-center justify-center gap-2">
+          <i class="fas fa-pencil-ruler text-blue-900"></i> UI/UX Design
+        </h4>
+        <p class="text-gray-600 leading-relaxed">Clean, modern interfaces and seamless user experiences.</p>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-xl rounded-3xl shadow-xl p-8 text-center hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 border border-blue-100" data-aos="zoom-in" data-aos-delay="200">
+        <img src="assets/Mobile-UI.jpeg" alt="Mobile Design" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover ring-4 ring-blue-200 shadow-lg">
+        <h4 class="text-xl font-bold mb-3 text-blue-900 flex items-center justify-center gap-2">
+          <i class="fas fa-mobile-alt text-blue-900"></i> Mobile Design
+        </h4>
+        <p class="text-gray-600 leading-relaxed">Designs that look amazing across all screen sizes.</p>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-xl rounded-3xl shadow-xl p-8 text-center hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 border border-blue-100" data-aos="zoom-in" data-aos-delay="300">
+        <img src="assets/Digital-Branding.jpg" alt="Digital Branding" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover ring-4 ring-blue-200 shadow-lg">
+        <h4 class="text-xl font-bold mb-3 text-blue-900 flex items-center justify-center gap-2">
+          <i class="fas fa-bullhorn text-blue-900"></i> Digital Branding
+        </h4>
+        <p class="text-gray-600 leading-relaxed">Establish a strong visual identity for your business online.</p>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-xl rounded-3xl shadow-xl p-8 text-center hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 border border-blue-100" data-aos="zoom-in" data-aos-delay="400">
+        <img src="assets/Optimization.jpg" alt="SEO Optimization" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover ring-4 ring-blue-200 shadow-lg">
+        <h4 class="text-xl font-bold mb-3 text-blue-900 flex items-center justify-center gap-2">
+          <i class="fas fa-chart-line text-blue-900"></i> SEO Optimization
+        </h4>
+        <p class="text-gray-600 leading-relaxed">Boost your website's search engine rankings and visibility.</p>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-xl rounded-3xl shadow-xl p-8 text-center hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 border border-blue-100" data-aos="zoom-in" data-aos-delay="500">
+        <img src="assets/IT-Maintenance-Support.avif" alt="Support & Maintenance" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover ring-4 ring-blue-200 shadow-lg">
+        <h4 class="text-xl font-bold mb-3 text-blue-900 flex items-center justify-center gap-2">
+          <i class="fas fa-tools text-blue-900"></i> Support & Maintenance
+        </h4>
+        <p class="text-gray-600 leading-relaxed">We’re here to ensure your website stays up and running.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="bg-white py-20">
+    <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+      <h3 class="text-3xl font-bold mb-6 text-blue-900">What Our Clients Say</h3>
+      <div class="text-gray-600 italic max-w-2xl mx-auto text-lg leading-relaxed">
+        "Their designs are clean, their development is solid, and the support is fantastic! Highly recommend."
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section id="contact" class="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
+    <h3 class="text-3xl font-bold mb-4">Let’s Work Together</h3>
+    <p class="mb-6 text-lg">Need a website or digital solution? Let us know!</p>
+    <a href="#" class="inline-block bg-white text-blue-600 font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-gray-100 transition-all duration-300">
+      Contact Us
+    </a>
+  </section>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
